@@ -1,6 +1,6 @@
 # PhotoSorter
 
-Prosty program konsolowy w C#, który monitoruje wskazany folder (domyślnie `Pulpit/Source`) i automatycznie sortuje pliki do folderu docelowego (`Pulpit/Sorted`). Aplikacja odczytuje datę wykonania zdjęcia z EXIF, odczytuje współrzędne GPS (jeśli są) i wykonuje reverse-geocoding przez Nominatim (OpenStreetMap), tworząc strukturę katalogów: `Rok / Miesiąc / Kraj / Miasto`. Obsługuje też pliki ZIP (rozpakowuje i przetwarza zawartość) oraz ogólne pliki.
+Prosty program konsolowy w C#, który monitoruje wskazany folder (domyślnie `Pulpit/Source`) i automatycznie sortuje pliki do folderu docelowego (domyślnie `Pulpit/Sorted`). Aplikacja odczytuje datę wykonania zdjęcia z EXIF, odczytuje współrzędne GPS (jeśli są) i wykonuje reverse-geocoding przez Nominatim (OpenStreetMap), tworząc strukturę katalogów: `Rok / Miesiąc / Kraj / Miasto`. Obsługuje też pliki ZIP (rozpakowuje i przetwarza zawartość) oraz ogólne pliki.
 
 ---
 
