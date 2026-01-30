@@ -52,7 +52,6 @@ class Program
 
         Console.WriteLine($"\n[START] Monitorowanie: {WatchPath}");
         Console.WriteLine($"[CEL] Folder docelowy: {TargetPath}");
-        Console.WriteLine("[INFO] Miesiące będą zapisywane słownie.");
         Console.WriteLine("Naciśnij [Enter], aby wyjść.");
         Console.ReadLine();
     }
